@@ -1,2 +1,7 @@
-# waset-co-studio-brand-kit
-Waset Co Studio brand identity, motion specification, and v35 design reference.
+# Waset Co Studio — ملف الهوية للمصمم
+
+لبناء موقع جديد بنفس هوية وحركة موقع Waset الحالي، أرسل **مجلد `brand-kit` كاملًا** أو ملف ZIP الذي يحتويه إلى المصمم أو الشات الآخر.
+
+ابدأ بـ [`WEBSITE-DESIGN-BRIEF.md`](WEBSITE-DESIGN-BRIEF.md): فيه وصف الحركة بالأرقام، وصف الألوان والأشكال، برومبت جاهز للنسخ، ومعايير لمراجعة النتيجة. [`BRAND.md`](BRAND.md) يشرح الهوية كاملة، و[`brand.html`](brand.html) يعرضها بصريًا. مجلد `reference-code/` يحتوي نسخة من كود موقع v35 للرجوع إلى الحركة الأصلية؛ `logos/` و`fonts/` و`imagery/` فيها الأصول المرئية. لا توجد فيديوهات أو بيانات خاصة داخل الباكج.
+
+الموقع المعتمد الذي استخرجنا منه الهوية هو `/design-preview.html?v=35`، وليس الصفحة القديمة `/`.

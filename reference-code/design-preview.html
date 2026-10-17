@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" data-surface="gradient">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#e8f1f3">
+  <meta name="description" content="Waset Co Studio — independent video post-production for films that move people.">
+  <title>Waset Co Studio — Design Preview</title>
+  <link rel="preload" href="/assets/plusjakartasans.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/design-preview.css?v=25">
+  <script src="/design-preview.js?v=35" defer></script>
+
+  <link rel="stylesheet" href="/assets/scroll-motion.css?v=25">
+  <script src="/assets/scroll-motion.js?v=25" defer></script>
+  <link rel="stylesheet" href="/assets/cinema-experience.css?v=35">
+  <script src="/assets/cinema-experience.js?v=27"></script>
+  <link rel="stylesheet" href="/assets/hero-background.css?v=25">
+  <script src="/assets/hero-background.js?v=25" defer></script>
+  <link rel="stylesheet" href="/assets/hero-ambient.css?v=34">
+  <script src="/assets/hero-ambient.js?v=34" defer></script>
+  <link rel="stylesheet" href="/assets/vendor-lenis-1.3.27.css">
+  <link rel="stylesheet" href="/assets/preview-surfaces.css?v=35">
+  <script src="/assets/vendor-lenis-1.3.27.min.js" defer></script>
+  <script src="/assets/preview-surfaces.js?v=25" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="preview-ribbon"><span>WASET / NEW DIRECTION</span><span>Private design preview</span><a href="/">View current website ↗</a></div>
+
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-scene">
+        <div class="hero-backdrop" aria-hidden="true">
+          <img id="hero-poster" src="/assets/waset-hero-scene.jpg" alt="" fetchpriority="high">
+          <video id="hero-video" src="/assets/waset-hero-sound.mp4" autoplay loop playsinline preload="metadata" poster="/assets/waset-hero-scene.jpg"></video>
+        </div>
+        <div class="hero-scene-shade" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Waset Co Studio — home"><img src="/assets/waset-logo.svg" alt="Waset Co Studio" width="762" height="129"><span>POST-PRODUCTION STUDIO</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation"><a href="#work">Selected work</a><a href="#studio">The studio</a><a href="#reviews">Client voices</a></nav>
+    <button class="header-contact" type="button" data-contact>Start a project <span aria-hidden="true">↗</span></button>
+    <button class="menu-toggle" type="button" aria-controls="mobile-nav" aria-expanded="false">Menu <span aria-hidden="true">+</span></button>
+  </header>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden><a href="#work">Selected work</a><a href="#studio">The studio</a><a href="#reviews">Client voices</a><button type="button" data-contact>Start a project ↗</button></nav>
+        <div class="hero-topline"><span class="micro-label"><span class="live-dot"></span> INDEPENDENT POST-PRODUCTION STUDIO</span><button id="hero-sound-toggle" type="button" aria-pressed="false"><span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="sound-label">Enable sound</span></button><button id="motion-toggle" type="button" aria-pressed="false">Pause motion <span aria-hidden="true">Ⅱ</span></button></div>
+        <div class="hero-message">
+          <p class="hero-kicker">EDITING. COLOR. SOUND.</p>
+          <h1 id="hero-title">Your footage.<br><em>Fully felt.</em></h1>
+          <p class="hero-description">We turn your footage into films<br>that hold attention. And stay with people.</p>
+          <div class="hero-actions"><button class="hero-film" type="button" id="hero-film" aria-label="Watch featured film"><span class="watch-symbol" aria-hidden="true">▶</span> Watch the film</button><button class="hero-contact" type="button" data-contact>Start a project <span aria-hidden="true">↗</span></button></div>
+        </div>
+        <div class="hero-scene-footer"><span><small>FEATURED FILM / 01</small><strong id="featured-title">22719 E Range</strong></span><a href="#work">Explore the work <span aria-hidden="true">↓</span></a></div>
+      </div>
+    </section>
+
+    <aside class="proof" aria-label="Studio experience"><div class="proof-stat"><strong>2,000<span>+</span></strong><span>VIDEOS DELIVERED</span></div><div class="proof-stat"><strong>50<span>+</span></strong><span>CLIENTS WORKED WITH</span></div></aside>
+
+    <section class="clients-section section-shell" aria-labelledby="clients-title"><div class="clients-top"><h2 id="clients-title">With creative teams at</h2><span>SELECTED COLLABORATIONS</span></div><div class="client-names" aria-label="Selected clients"><span>Explore One Media</span><span>Living Proof</span><span>Inside Spokane</span><span>APEX Productions</span><span>Rocket Media</span></div></section>
+
+    <section class="work-section section-shell" id="work" aria-label="Selected films">
+      <div class="filter-row" role="group" aria-label="Filter films"><button type="button" data-filter="all" aria-pressed="true">All films <span id="all-count">03</span></button><button type="button" data-filter="architecture" aria-pressed="false">Property films</button><button type="button" data-filter="luxury" aria-pressed="false">Social edits</button><button type="button" data-filter="lifestyle" aria-pressed="false">Brand films</button><span id="filter-count" role="status">03 FILMS</span></div>
+      <div class="work-grid" id="work-grid" aria-live="polite"><p class="loading-films">Loading selected films…</p></div>
+    </section>
+
+    <section class="studio-section" id="studio" aria-labelledby="studio-title"><div class="studio-inner"><div class="studio-heading"><h2 id="studio-title">Every frame.<br><em>A <span class="inline-film" aria-hidden="true"><img src="/assets/waset-hero-scene.jpg" alt="" loading="lazy"><video id="inline-video" src="/assets/waset-hero-scene.mp4" muted loop playsinline preload="none"></video></span> feeling.</em></h2></div></div></section>
+
+    <section class="reviews-section section-shell" id="reviews" aria-label="Client reviews"><p class="sample-disclosure">DESIGN PREVIEW · FICTIONAL NAMES AND REVIEWS FOR LAYOUT ONLY.</p><div class="review-grid"><figure><div class="review-rating"><span class="review-stars" role="img" aria-label="Sample rating: five out of five stars">★★★★★</span></div><figcaption><span class="review-avatar" aria-hidden="true">AM</span><span class="review-person"><span>Alex Morgan</span><small>Independent videographer · Property film</small></span><b>Sample</b></figcaption><blockquote>“Every cut had a reason, and the final film gave the property a real sense of flow.”</blockquote></figure><figure><div class="review-rating"><span class="review-stars" role="img" aria-label="Sample rating: five out of five stars">★★★★★</span></div><figcaption><span class="review-avatar" aria-hidden="true">JL</span><span class="review-person"><span>Jamie Lee</span><small>Production lead · Ongoing partnership</small></span><b>Sample</b></figcaption><blockquote>“Thoughtful pacing and a finish that made the whole project feel cohesive.”</blockquote></figure><figure><div class="review-rating"><span class="review-stars" role="img" aria-label="Sample rating: five out of five stars">★★★★★</span></div><figcaption><span class="review-avatar" aria-hidden="true">SR</span><span class="review-person"><span>Sam Rivera</span><small>Agency producer · Brand film</small></span><b>Sample</b></figcaption><blockquote>“They understood the brief in one call and delivered a cut we didn't need to fix.”</blockquote></figure><figure><div class="review-rating"><span class="review-stars" role="img" aria-label="Sample rating: five out of five stars">★★★★★</span></div><figcaption><span class="review-avatar" aria-hidden="true">TB</span><span class="review-person"><span>Taylor Brooks</span><small>Real-estate creator · Social edits</small></span><b>Sample</b></figcaption><blockquote>“Fast turnarounds, clean color and edits that actually stop the scroll.”</blockquote></figure><figure><div class="review-rating"><span class="review-stars" role="img" aria-label="Sample rating: five out of five stars">★★★★★</span></div><figcaption><span class="review-avatar" aria-hidden="true">JH</span><span class="review-person"><span>Jordan Hayes</span><small>Creative director · Brand film</small></span><b>Sample</b></figcaption><blockquote>“The sound design alone lifted the film. Every version felt more finished than the last.”</blockquote></figure></div></section>
+
+  </main>
+  <div class="closing-stage"><div class="closing-card">
+    <section class="closing-section" id="contact" aria-labelledby="closing-title"><div class="closing-inner"><p class="eyebrow">THE NEXT FILM STARTS HERE</p><h2 id="closing-title">Let's make<br><em>your next film.</em></h2><div><p>Bring the footage. Bring the idea. We'll help you find the feeling.</p><button class="closing-button" type="button" data-contact>Start a project <span aria-hidden="true">↗</span></button></div></div></section>
+  <footer><a class="footer-brand" href="#top"><img src="/assets/waset-logo-ink.svg" alt="Waset Co Studio" width="762" height="129"><span>POST-PRODUCTION STUDIO</span></a><span>© WASET CO STUDIO</span><div><a href="#work">Work</a><a href="#studio">Studio</a><a href="#reviews">Reviews</a><a href="#top">Back to top ↑</a></div></footer>
+  </div></div>
+
+  <dialog data-lenis-prevent id="film-dialog" class="film-dialog" aria-labelledby="film-dialog-title"><div class="dialog-bar"><span>WASET / SELECTED FILM</span><button class="dialog-close" type="button" aria-label="Close film">×</button></div><div class="dialog-media"><video id="dialog-video" controls playsinline preload="metadata" hidden></video><iframe id="dialog-embed" title="Selected film" allow="autoplay; picture-in-picture; encrypted-media" allowfullscreen hidden></iframe></div><div class="dialog-info"><span id="dialog-category"></span><h2 id="film-dialog-title"></h2><p id="dialog-description"></p><button type="button" data-contact>Discuss a project like this ↗</button></div></dialog>
+  <dialog data-lenis-prevent id="contact-dialog" class="contact-dialog" aria-labelledby="contact-title"><div class="dialog-bar"><span>WASET / YOUR BRIEF</span><button class="dialog-close" type="button" aria-label="Close project form">×</button></div><div class="contact-dialog-inner"><p class="eyebrow">LET'S BEGIN</p><h2 id="contact-title">Tell us about<br>your next film.</h2><p>Use this preview to shape a brief and download it. Nothing is sent to the studio yet.</p><form id="brief-form"><label>What are you making?<select name="type"><option>Property film</option><option>Social edit</option><option>Brand film</option><option>Ongoing partnership</option></select></label><div class="form-pair"><label>Your name<input name="name" autocomplete="name" required maxlength="100" placeholder="Your name"></label><label>Email<input type="email" name="email" autocomplete="email" required maxlength="200" placeholder="you@studio.com"></label></div><label>Tell us about the footage and the finish<textarea name="details" required maxlength="5000" rows="4" placeholder="A few lines about the film, the audience and your timeline..."></textarea></label><button class="form-submit" type="submit">Download your brief <span aria-hidden="true">↓</span></button><p id="brief-status" role="status"></p></form></div></dialog>
+</body>
+</html>

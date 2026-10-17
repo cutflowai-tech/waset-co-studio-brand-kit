@@ -1,0 +1,27 @@
+/* Waset Co Studio · identity tokens derived from design-preview.html v35. */
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("./fonts/plusjakartasans.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+:root {
+  --waset-paper: #f7f7f2;
+  --waset-white: #ffffff;
+  --waset-ink: #102a37;
+  --waset-muted: #47616e;
+  --waset-line: #d4dfe0;
+  --waset-teal: #0aa3be;
+  --waset-blue: #087da5;
+  --waset-blue-deep: #076a8e;
+  --waset-night: #071922;
+  --waset-gallery: rgb(255 255 255 / 97%);
+  --waset-gradient: linear-gradient(125deg, #0aa3be 0%, #0891b2 42%, #087da5 72%, #076a8e 100%);
+  --waset-font: "Plus Jakarta Sans", Arial, sans-serif;
+  --waset-radius-card: 28px;
+  --waset-radius-media: 42px;
+  --waset-radius-pill: 999px;
+  --waset-content-width: 1450px;
+}

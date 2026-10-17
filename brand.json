@@ -1,0 +1,76 @@
+{
+  "name": "Waset Co Studio",
+  "tagline": "Your footage. Fully felt.",
+  "description": "Independent video post-production studio. The current preview presents editing, color and sound through real film work, a restrained cinematic interface and direct project invitations.",
+  "sourceUrl": "http://127.0.0.1:8765/design-preview.html?v=35",
+  "status": "Proposed brand identity derived from the approved website preview; ready for owner review",
+  "logo": {
+    "primary": "logos/waset-ink.svg",
+    "alternates": ["logos/waset-light.svg"],
+    "notes": "Existing cleaned Waset mark. Use ink on light surfaces and the light version over video or dark surfaces. The POST-PRODUCTION STUDIO descriptor is separate text centered under the mark in the website lockup; neither SVG contains it. Preserve proportions."
+  },
+  "colors": [
+    {"role":"background","hex":"#f7f7f2","oklch":"oklch(97.5% 0.007 107)","name":"Warm Paper","usage":"Primary page ground, measured from body"},
+    {"role":"surface","hex":"#ffffff","oklch":"oklch(100% 0 90)","name":"Film White","usage":"Buttons, cards and the gallery surface at 97% opacity when film is behind it"},
+    {"role":"foreground","hex":"#102a37","oklch":"oklch(27.1% 0.040 233)","name":"Petrol Ink","usage":"Primary copy, dark controls and the ink logo"},
+    {"role":"muted","hex":"#47616e","oklch":"oklch(47.7% 0.037 230)","name":"Slate Blue","usage":"Secondary copy and quiet metadata"},
+    {"role":"border","hex":"#d4dfe0","oklch":"oklch(89.6% 0.012 203)","name":"Mist Line","usage":"Measured portrait film card hairline; use sparingly"},
+    {"role":"accent","hex":"#0aa3be","oklch":"oklch(65.9% 0.115 215)","name":"Waset Teal","usage":"Logo accent and the first stop of the closing identity gradient"},
+    {"role":"accent-secondary","hex":"#087da5","oklch":"oklch(55.3% 0.108 230)","name":"Deep Cyan","usage":"Existing --blue token, links, hover accents and the closing gradient's middle stop"}
+  ],
+  "supportingColors": [
+    {"hex":"#076a8e","name":"Gradient Depth","usage":"Final stop of the approved closing card gradient"},
+    {"hex":"#071922","name":"Night Ink","usage":"Dark preview ribbon, overlays and video depth"}
+  ],
+  "signatureGradient": "linear-gradient(125deg, #0aa3be 0%, #0891b2 42%, #087da5 72%, #076a8e 100%)",
+  "typography": {
+    "display": {"family":"Plus Jakarta Sans","fallbacks":["Arial","sans-serif"],"weights":[400,500,600],"notes":"Approved default. Large editorial headings; measured hero 94px/1.04 with tight letter spacing at a 3425px viewport."},
+    "body": {"family":"Plus Jakarta Sans","fallbacks":["Arial","sans-serif"],"weights":[400,500,600,700],"notes":"Approved default; body, controls, statistics and small uppercase labels. Self-hosted file copied to fonts/."}
+  },
+  "voice": {
+    "adjectives": ["cinematic", "assured", "human", "concise"],
+    "tone": "Short, sensory lines grounded in the craft and the audience's footage. Speak as a skilled collaborator; keep claims concrete and avoid inflated marketing language.",
+    "messagingPillars": ["The client's footage is the starting point", "Editing, color and sound create feeling", "Films should hold attention and stay with people", "A direct, collaborative invitation to make the next film"],
+    "vocabulary": {"use":["footage","film","frame","feeling","editing","color","sound","attention"],"avoid":["revolutionary","game-changing","content factory","viral guarantee","furniture or architecture positioning"]},
+    "observedCopy": ["Your footage. Fully felt.", "Every frame. A feeling.", "We turn your footage into films that hold attention. And stay with people.", "Bring the footage. Bring the idea. We'll help you find the feeling."]
+  },
+  "imagery": {
+    "style": "Real moving film frames, not generic lifestyle stock photography.",
+    "subjects": ["property films", "vertical social edits", "brand and anniversary films", "details from the actual client footage"],
+    "treatment": "Large image-led compositions, natural frame colors, soft paper fades and restrained video-edge ambient light. Keep portrait footage vertical and uncropped where practical.",
+    "avoid": ["fake phone bezels", "heavy UI over footage", "decorative waveform timelines", "unrelated architecture stock photography"],
+    "samples": [
+      {"file":"imagery/hero-scene.jpg","kind":"hero","caption":"Approved hero film still"},
+      {"file":"imagery/featured-property.jpg","kind":"film","caption":"Featured property film"},
+      {"file":"imagery/social-edit.jpg","kind":"reel","caption":"Vertical social edit"},
+      {"file":"imagery/anniversary.jpg","kind":"reel","caption":"Vertical anniversary film"},
+      {"file":"imagery/property-detail.jpg","kind":"detail","caption":"Property film frame"},
+      {"file":"imagery/social-detail.jpg","kind":"detail","caption":"Social edit frame"},
+      {"file":"imagery/brand-detail.jpg","kind":"detail","caption":"Brand film frame"}
+    ]
+  },
+  "layout": {
+    "radius": "28–42px media and cards; 999px pill controls",
+    "borderWeight": "1px, only where separation is needed",
+    "spacing": "Generous section spacing and breathing room; content width around 1450px in the approved preview",
+    "postureRules": ["Let real footage lead; copy stays short and centered in the hero", "Use warm paper and near-white surfaces to give video room", "Keep portrait reels as simple adjacent film cards", "Use wide, soft dissolves between film and paper", "Motion should feel restrained and have reduced-motion fallback"]
+  },
+  "motion": {
+    "specification": "WEBSITE-DESIGN-BRIEF.md",
+    "reference": "design-preview.html?v=35 in the Waset website repository",
+    "interpolation": "smoothstep(clamp(p,0,1)) = p*p*(3-2*p)",
+    "intro": {"filmScale":[1.25,1],"durationMs":1900,"easing":"cubic-bezier(.22,1,.36,1)","desktopGutterPx":24,"mobileGutterPx":12,"textRevealMs":650,"textStaggerMs":75,"textLiftPx":14,"skippable":true},
+    "heroToBackground": {"sameVideoElement":true,"distanceHeroOrViewportHeights":1.05,"contentFadeDistance":0.52,"contentLiftPx":-24,"paperVeilFinalOpacity":0.76,"reversible":true},
+    "ambient": {"edgeColorPools":5,"sampleCanvasPx":[48,27],"minimumSampleIntervalMs":80,"sampleColorOpacity":0.42,"desktopLayerOpacity":0.86,"mobileLayerOpacity":0.72,"fadeOutViewportHeight":0.6},
+    "clients": {"initialOpacity":0.2,"initialLiftPxDesktop":32,"initialLiftPxMobile":18,"staggerProgress":0.055},
+    "filmCards": {"initialScale":0.94,"initialLiftPxDesktop":32,"initialLiftPxMobile":16,"featuredMaskInsetPercent":12,"otherMaskInsetPercent":5,"portraitMask":false,"posterHoverScale":1.04,"posterHoverMs":700,"videoCrossfadeMs":350},
+    "studioCapsule": {"horizontalInsetPercent":[29,0]},
+    "closingCard": {"initialScaleDesktop":0.88,"initialScaleMobile":0.94,"initialLiftPxDesktop":30,"initialLiftPxMobile":16,"finalScale":1},
+    "accessibility": ["prefers-reduced-motion renders complete static layout", "Pause motion control disables scroll-linked effects", "intro can be skipped without scroll lock", "keyboard focus exposes full cards and media controls"]
+  },
+  "provenance": {
+    "measuredFrom": "Waset local design preview v35 and its CSS/assets on 2026-10-16",
+    "approvalScope": "The website design is approved; this cross-channel brand system is a first formalization for review.",
+    "claimsNote": "Five review cards in the preview are fictional samples. They must not be used as testimonials. Client names and numeric proof points were not independently audited for this kit."
+  }
+}

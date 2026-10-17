@@ -1,0 +1,17 @@
+/* One live hero film becomes the page backdrop; the content stays above it. */
+.film-background{position:fixed;z-index:0;pointer-events:none;overflow:hidden;isolation:isolate;background:#688d9d}
+.film-background .hero-backdrop{position:absolute;inset:0;z-index:0}
+.film-background .hero-scene-shade{position:absolute;inset:0;z-index:1;opacity:var(--hero-shade-opacity,1)}
+.film-background::after{content:'';position:absolute;inset:0;z-index:2;background:var(--paper);opacity:var(--film-veil,0)}
+html.film-background-ready body{isolation:isolate}
+html.film-background-ready main,html.film-background-ready .closing-stage{position:relative;z-index:1}
+html.film-background-ready .hero,html.film-background-ready .hero-scene{background:transparent}
+html.film-background-ready .proof,html.film-background-ready .clients-section,html.film-background-ready .work-section,html.film-background-ready .studio-section,html.film-background-ready .reviews-section{background:transparent}
+html.film-background-ready .studio-section::before{opacity:0}
+html.film-background-ready .hero .site-header,html.film-background-ready .hero-message,html.film-background-ready .hero-scene-footer,html.film-background-ready .hero .hero-topline,html.film-background-ready .hero .mobile-nav{opacity:var(--hero-content-opacity,1);transform:translateY(var(--hero-content-y,0px))}
+.background-controls{position:fixed;z-index:20;right:24px;bottom:22px;display:flex;align-items:center;gap:4px;padding:5px;border-radius:999px;background:#102a37ed;color:#fff;border:1px solid #ffffff40;box-shadow:0 6px 24px #102a3720}
+.background-controls[hidden]{display:none}
+.background-controls button{border:0;background:transparent;color:inherit;border-radius:999px;min-height:36px;padding:8px 12px;font:500 10px var(--body)}
+.background-controls button:hover{background:#ffffff20}
+.background-controls button:focus-visible{outline:2px solid #9bdce5;outline-offset:1px}
+@media(max-width:760px){.background-controls{right:14px;bottom:14px}.background-controls button{min-height:36px;padding:7px 10px}}

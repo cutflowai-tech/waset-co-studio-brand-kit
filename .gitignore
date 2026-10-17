@@ -1,0 +1,9 @@
+.DS_Store
+*.mp4
+*.mov
+*.m4v
+*.sqlite
+*.db
+*.zip
+.env
+.env.*
